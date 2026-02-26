@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+
+@theme inline {
+  /* 오운완 문서 기반 디자인 토큰 (owoonwan_doc) */
+  --color-bg-base: #0a0a14;
+  --color-bg-screen: #1a1a2e;
+  --color-bg-card: #16213e;
+  --color-bg-card-selected: #0d2137;
+  --color-border: #233554;
+  --color-border-active: #00e5ff;
+  --color-text-primary: #ffffff;
+  --color-text-muted: #8892b0;
+  --color-accent-start: #00e5ff;
+  --color-accent-end: #7c4dff;
+  --radius-card: 1rem;
+  --radius-button: 1rem;
+  /* 태블릿 최적화 뷰 */
+  --sidebar-width: 16rem;
+  --container-tablet: 960px;
+  --container-max: 1280px;
+  --touch-min: 44px;
+  --space-page: 1.5rem;
+  --space-page-md: 2rem;
+  --space-section: 1.25rem;
+}
+
+@layer base {
+  html {
+    font-size: 16px;
+  }
+  @media (min-width: 768px) {
+    html {
+      font-size: 17px;
+    }
+  }
+  body {
+    @apply antialiased;
+    background-color: var(--color-bg-base);
+    color: var(--color-text-primary);
+  }
+}
+
+/* 태블릿 이상: 메인 콘텐츠 중앙 정렬 래퍼 */
+@layer components {
+  .tablet-container {
+    width: 100%;
+    max-width: var(--container-tablet);
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .tablet-container-wide {
+    max-width: var(--container-max);
+  }
+}
