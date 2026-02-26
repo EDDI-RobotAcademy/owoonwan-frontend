@@ -1,0 +1,1 @@
+export { ConsultationView } from './ConsultationView';
